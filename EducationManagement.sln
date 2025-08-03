@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EducationManagement", "EducationManagement\EducationManagement.csproj", "{A04B0A6A-7431-4920-A21E-94A84601163A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EducationManagement_DLL", "EducationManagement_DLL\EducationManagement_DLL.csproj", "{3457C8F7-1CA7-483B-854D-A747468351B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A04B0A6A-7431-4920-A21E-94A84601163A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A04B0A6A-7431-4920-A21E-94A84601163A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A04B0A6A-7431-4920-A21E-94A84601163A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A04B0A6A-7431-4920-A21E-94A84601163A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3457C8F7-1CA7-483B-854D-A747468351B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3457C8F7-1CA7-483B-854D-A747468351B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3457C8F7-1CA7-483B-854D-A747468351B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3457C8F7-1CA7-483B-854D-A747468351B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18045167-45E9-43A7-884C-7F7A02729A16}
+	EndGlobalSection
+EndGlobal
